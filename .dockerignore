@@ -1,0 +1,6 @@
+.git
+.env
+*.md
+.gitignore
+docker-compose.yml
+coverage.out
