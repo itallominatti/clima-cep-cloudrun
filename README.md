@@ -4,10 +4,19 @@ Serviço em Go que recebe um CEP brasileiro, descobre a cidade pelo [ViaCEP](htt
 
 ## 🌐 URL no Cloud Run
 
-**https://CLOUD_RUN_URL**
+**https://clima-cep-cloudrun-git-378490151653.europe-west1.run.app**
+
+Exemplos de uso:
 
 ```bash
-curl https://CLOUD_RUN_URL/weather/01001000
+# 200 OK — CEP válido
+curl https://clima-cep-cloudrun-git-378490151653.europe-west1.run.app/weather/01001000
+
+# 422 Unprocessable Entity — invalid zipcode
+curl -i https://clima-cep-cloudrun-git-378490151653.europe-west1.run.app/weather/123
+
+# 404 Not Found — can not find zipcode
+curl -i https://clima-cep-cloudrun-git-378490151653.europe-west1.run.app/weather/99999999
 ```
 
 ## API
